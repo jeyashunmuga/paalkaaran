@@ -1,0 +1,12 @@
+.item-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+#customerPurchases {
+  display: grid;
+  gap: 12px;
+}
